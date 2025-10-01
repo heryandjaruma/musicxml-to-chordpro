@@ -1,5 +1,6 @@
 
 import xml2js from 'xml2js';
+import type { XMLParsedElement } from './types';
 
 
 
@@ -9,15 +10,15 @@ import xml2js from 'xml2js';
  * @returns {Array} Array of measures in their original order.
  */
 async function getMeasures(xmlData: string) {
-    const result = await xml2js.parseStringPromise(xmlData, {
-        explicitChildren: true,
-        preserveChildrenOrder: true,
-        charsAsChildren: true
-    })
-    const partwise = result['score-partwise']
-    const part = partwise['part'][0]
-    const measures = part['measure']
-    return measures
+  const result = await xml2js.parseStringPromise(xmlData, {
+    explicitChildren: true,
+    preserveChildrenOrder: true,
+    charsAsChildren: true
+  })
+  const partwise = result['score-partwise']
+  const part = partwise['part'][0]
+  const measures = part['measure']
+  return measures
 }
 
 /**
@@ -26,19 +27,54 @@ async function getMeasures(xmlData: string) {
  * @returns The corresponding ChordPro extension for the harmony kind.
  */
 function fromHarmonyToChordProExtension(harmonyKind: any) {
-    if (harmonyKind === 'major') return 'maj'
-    if (harmonyKind === 'minor') return 'm'
-    if (harmonyKind === 'diminished') return 'dim'
-    if (harmonyKind === 'augmented') return 'aug'
-    return ''
+  if (harmonyKind === 'major') return 'maj'
+  if (harmonyKind === 'minor') return 'm'
+  if (harmonyKind === 'diminished') return 'dim'
+  if (harmonyKind === 'augmented') return 'aug'
+  return ''
 }
 
 function parseHarmonyElement(harmonyElement: any) {
-    return {root: harmonyElement['root'][0]['root-step'][0]._, kind: fromHarmonyToChordProExtension(harmonyElement['kind'][0]._)}
+  return { root: harmonyElement['root'][0]['root-step'][0]._, kind: fromHarmonyToChordProExtension(harmonyElement['kind'][0]._) }
 }
 
 function parseLyricElement(lyricsElement: any) {
-    return {text: lyricsElement['text'][0]._, syllabic: lyricsElement['syllabic'][0]._}
+  return { text: lyricsElement['text'][0]._, syllabic: lyricsElement['syllabic'][0]._ }
 }
 
-export { getMeasures, fromHarmonyToChordProExtension, parseHarmonyElement, parseLyricElement }
+/**
+ * Parse elements from a measure and extract relevant information.
+ * @param elements Array of elements to parse.
+ * @param attributes Attributes of the measure.
+ * @returns Array of parsed elements.
+ */
+function parseElementsFromAMeasure(elements: any[], attributes: any) {
+  const parsedElements: XMLParsedElement[] = []
+  for (const element of elements) {
+    if (element['#name'] === 'harmony') {
+      const { root, kind } = parseHarmonyElement(element)
+      parsedElements.push({
+        type: 'chord',
+        value: root + kind
+      })
+    }
+    else if (element['#name'] === 'note') {
+      if (element['lyric']) {
+        const { text, syllabic } = parseLyricElement(element['lyric'][0])
+        parsedElements.push({
+          type: 'lyric',
+          value: text,
+          syllabic: syllabic
+        })
+      }
+      if (element['rest']) {
+        parsedElements.push({
+          type: 'rest',
+          value: '1'
+        })
+      }
+    }
+  }
+  return parsedElements
+}
+export { getMeasures, fromHarmonyToChordProExtension, parseHarmonyElement, parseLyricElement, parseElementsFromAMeasure }

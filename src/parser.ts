@@ -20,6 +20,11 @@ async function getMeasures(xmlData: string) {
     return measures
 }
 
+/**
+ * Convert a harmony kind from MusicXML to ChordPro format.
+ * @param harmonyKind A harmony kind parsed raw with xml2js from MusicXML
+ * @returns The corresponding ChordPro extension for the harmony kind.
+ */
 function fromHarmonyToChordProExtension(harmonyKind: any) {
     if (harmonyKind === 'major') return 'maj'
     if (harmonyKind === 'minor') return 'm'
@@ -28,15 +33,12 @@ function fromHarmonyToChordProExtension(harmonyKind: any) {
     return ''
 }
 
-async function getHarmonyFromMeasure(measure: any) {
-    const harmonies = measure['harmony']
-    if (!harmonies) return []
-    return harmonies
+function parseHarmonyElement(harmonyElement: any) {
+    return {root: harmonyElement['root'][0]['root-step'][0]._, kind: fromHarmonyToChordProExtension(harmonyElement['kind'][0]._)}
 }
 
-async function getLyricsFromMeasure(measure: any) {
-    const lyrics = measure['note'].map((note: any) => note['lyric'])
-    return lyrics
+function parseLyricElement(lyricsElement: any) {
+    return {text: lyricsElement['text'][0]._, syllabic: lyricsElement['syllabic'][0]._}
 }
 
-export { getMeasures, fromHarmonyToChordProExtension, getHarmonyFromMeasure, getLyricsFromMeasure }
+export { getMeasures, fromHarmonyToChordProExtension, parseHarmonyElement, parseLyricElement }

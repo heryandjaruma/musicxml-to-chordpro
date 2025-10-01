@@ -1,4 +1,4 @@
-import { fromHarmonyToChordProExtension, getHarmonyFromMeasure, getLyricsFromMeasure, getMeasures } from './parser.ts';
+import { getMeasures, parseHarmonyElement, parseLyricElement } from './parser.ts';
 import type { XMLParsedElement } from './types.ts';
 import fs from 'fs';
 
@@ -9,18 +9,19 @@ const measures = await getMeasures(xmlData)
 const parsedElements: XMLParsedElement[] = []
 for (const element of measures[3].$$) {
   if (element['#name'] === 'harmony') {
-    const kind = fromHarmonyToChordProExtension(element['kind'][0]._)
+    const {root, kind} = parseHarmonyElement(element)
     parsedElements.push({
       type: 'chord',
-      value: element['root'][0]['root-step'][0]._ + kind
+      value: root + kind
     })
   }
   else if (element['#name'] === 'note') {
     if (element['lyric']) {
+      const {text, syllabic} = parseLyricElement(element['lyric'][0])
       parsedElements.push({
         type: 'lyric',
-        value: element['lyric'][0]['text'][0]._,
-        syllabic: element['lyric'][0]['syllabic'][0]._
+        value: text,
+        syllabic: syllabic
       })
     }
     if (element['rest']) {

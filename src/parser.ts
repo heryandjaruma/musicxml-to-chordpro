@@ -48,7 +48,7 @@ function parseLyricElement(lyricsElement: any) {
  * @param attributes Attributes of the measure.
  * @returns Array of parsed elements.
  */
-function parseElementsFromAMeasure(elements: any[], attributes: any) {
+function parseElementsFromAMeasure(elements: any[]) {
   const parsedElements: XMLParsedElement[] = []
   for (const element of elements) {
     if (element['#name'] === 'harmony') {
@@ -73,6 +73,12 @@ function parseElementsFromAMeasure(elements: any[], attributes: any) {
           value: '1'
         })
       }
+    }
+    else if (element['#name'] === 'print' && element.$?.['new-system'] === 'yes') {
+      parsedElements.push({
+        type: 'newline',
+        value: 'newline'
+      })
     }
   }
   return parsedElements

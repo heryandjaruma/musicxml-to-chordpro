@@ -34,10 +34,20 @@ function fromHarmonyToChordProExtension(harmonyKind: any) {
   return ''
 }
 
+/**
+ * Parse a harmony element and extract relevant information.
+ * @param harmonyElement A harmony element parsed raw with xml2js from MusicXML
+ * @returns An object containing the root and kind of the harmony.
+ */
 function parseHarmonyElement(harmonyElement: any) {
   return { root: harmonyElement['root'][0]['root-step'][0]._, kind: fromHarmonyToChordProExtension(harmonyElement['kind'][0]._) }
 }
 
+/**
+ * Parse a lyric element and extract relevant information.
+ * @param lyricsElement A lyric element parsed raw with xml2js from MusicXML
+ * @returns An object containing the text and syllabic of the lyric.
+ */
 function parseLyricElement(lyricsElement: any) {
   return { text: lyricsElement['text'][0]._, syllabic: lyricsElement['syllabic'][0]._ }
 }
@@ -83,4 +93,5 @@ function parseElementsFromAMeasure(elements: any[]) {
   }
   return parsedElements
 }
+
 export { getMeasures, fromHarmonyToChordProExtension, parseHarmonyElement, parseLyricElement, parseElementsFromAMeasure }

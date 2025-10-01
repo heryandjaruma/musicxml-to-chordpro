@@ -27,10 +27,11 @@ async function getMeasures(xmlData: string) {
  * @returns The corresponding ChordPro extension for the harmony kind.
  */
 function fromHarmonyToChordProExtension(harmonyKind: any) {
-  if (harmonyKind === 'major') return 'maj'
+  if (harmonyKind === 'major') return ''
   if (harmonyKind === 'minor') return 'm'
   if (harmonyKind === 'diminished') return 'dim'
   if (harmonyKind === 'augmented') return 'aug'
+  if (harmonyKind === 'dominant') return '7'
   return ''
 }
 

@@ -4,6 +4,7 @@
     "xml2js": "^0.6.2"
   },
   "devDependencies": {
+    "@types/xml2js": "^0.4.14",
     "vite": "^7.1.7"
   }
 }

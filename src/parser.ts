@@ -94,4 +94,17 @@ function parseElementsFromAMeasure(elements: any[]) {
   return parsedElements
 }
 
+/**
+ * Parse a MusicXML file and extract relevant information from its measures.
+ * @param measures Array of measures to parse.
+ * @returns Array of parsed elements.
+ */
+export default function parseMusicXMLFromMeasures(measures: any[]) {
+  let parsedElements: XMLParsedElement[] = []
+  for (const measure of measures) {
+    parsedElements.push(...parseElementsFromAMeasure(measure.$$))
+  }
+  return parsedElements
+}
+
 export { getMeasures, fromHarmonyToChordProExtension, parseHarmonyElement, parseLyricElement, parseElementsFromAMeasure }

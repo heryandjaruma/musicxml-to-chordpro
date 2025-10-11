@@ -3,7 +3,7 @@ import type { XMLParsedElement } from './types.ts';
 import fs from 'fs';
 import { toChordPro } from './converter.ts';
 
-const xmlData = fs.readFileSync('nyanyian_1.musicxml', 'utf-8')
+const xmlData = fs.readFileSync('nyanyian_4.musicxml', 'utf-8')
 
 const measures = await getMeasures(xmlData)
 

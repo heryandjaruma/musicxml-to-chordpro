@@ -17,7 +17,7 @@ function toChordPro(tokens: XMLParsedElement[]): string {
       line += `[${token.value}]`;
     } 
     else if (token.type === 'lyric') {
-      line += token.value;
+      line += token.value
       
       if (token.syllabic === 'end' || token.syllabic === 'single') {
         line += ' ';

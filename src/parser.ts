@@ -12,15 +12,25 @@ async function getMeasures(xmlData: string) {
     attributeNamePrefix: '@_',
     textNodeName: '#text',
     parseAttributeValue: true,
-    trimValues: true
+    trimValues: true,
+    preserveOrder: true,
+    unpairedTags: ["hr", "br", "link", "meta"]
   });
-  
+
   const result = parser.parse(xmlData);
-  const partwise = result['score-partwise'];
-  const part = Array.isArray(partwise.part) ? partwise.part[0] : partwise.part;
-  const measures = Array.isArray(part.measure) ? part.measure : [part.measure];
-  
-  return measures;
+
+  // Find score-partwise in the ordered structure
+  const scorePartwise = result.find((item: any) => item['score-partwise']);
+  const partwiseContent = scorePartwise['score-partwise'];
+
+  // Find part in the ordered structure
+  const partItem = partwiseContent.find((item: any) => item.part);
+  const partContent = partItem ? partItem.part : [];
+
+  // Extract measures - they're in order now
+  const measures = partContent.filter((item: any) => item.measure).map((item: any) => item.measure);
+
+  return measures.length > 0 ? measures : [partContent];
 }
 
 /**
@@ -43,12 +53,18 @@ function fromHarmonyToChordProExtension(harmonyKind: string) {
  * @returns An object containing the root and kind of the harmony.
  */
 function parseHarmonyElement(harmonyElement: any) {
-  const rootStep = harmonyElement.root['root-step'];
-  const kind = harmonyElement.kind;
-  
+  const rootItem = harmonyElement.find((item: any) => item.root);
+  const kindItem = harmonyElement.find((item: any) => item.kind);
+
+  const rootStep = rootItem?.root?.find((item: any) => item['root-step']);
+  const kind = kindItem?.kind;
+
+  const rootValue = rootStep ? rootStep['root-step'][0]['#text'] : '';
+  const kindValue = Array.isArray(kind) ? kind[0]['#text'] : (kind?.['#text'] || kind || '');
+
   return {
-    root: typeof rootStep === 'string' ? rootStep : rootStep['#text'],
-    kind: fromHarmonyToChordProExtension(typeof kind === 'string' ? kind : kind['#text'])
+    root: rootValue,
+    kind: fromHarmonyToChordProExtension(kindValue)
   };
 }
 
@@ -58,73 +74,77 @@ function parseHarmonyElement(harmonyElement: any) {
  * @returns An object containing the text and syllabic of the lyric.
  */
 function parseLyricElement(lyricsElement: any) {
-  const text = lyricsElement.text;
-  const syllabic = lyricsElement.syllabic;
-  
+  const textItem = lyricsElement.find((item: any) => item.text);
+  const syllabicItem = lyricsElement.find((item: any) => item.syllabic);
+
+  const text = textItem?.text;
+  const syllabic = syllabicItem?.syllabic;
+
   return {
-    text: typeof text === 'string' ? text : text['#text'],
-    syllabic: typeof syllabic === 'string' ? syllabic : syllabic['#text']
+    text: Array.isArray(text) ? text[0]['#text'] : (text?.['#text'] || text || ''),
+    syllabic: Array.isArray(syllabic) ? syllabic[0]['#text'] : (syllabic?.['#text'] || syllabic || '')
   };
 }
 
 /**
  * Parse elements from a measure and extract relevant information.
- * @param measure The measure object containing various musical elements.
+ * @param measure The measure array containing various musical elements in order.
  * @returns Array of parsed elements.
  */
-function parseElementsFromAMeasure(measure: any) {
+function parseElementsFromAMeasure(measure: any[]) {
   const parsedElements: XMLParsedElement[] = [];
-  
-  // Extract all child elements - fast-xml-parser structures them as direct properties
-  const elementKeys = Object.keys(measure).filter(key => !key.startsWith('@_'));
-  
-  // Process each type of element that might exist
-  const processElement = (key: string, element: any) => {
-    if (key === 'harmony') {
-      const { root, kind } = parseHarmonyElement(element);
+
+  if (!Array.isArray(measure)) {
+    return parsedElements;
+  }
+
+  // Process each element in order
+  for (const element of measure) {
+    const elementType = Object.keys(element).find(key => !key.startsWith('@_') && !key.startsWith('#'));
+
+    if (!elementType) continue;
+
+    const elementValue = element[elementType];
+
+    if (elementType === 'harmony') {
+      const { root, kind } = parseHarmonyElement(elementValue);
       parsedElements.push({
         type: 'chord',
         value: root + kind
       });
     }
-    else if (key === 'note') {
-      if (element.lyric) {
-        const lyric = Array.isArray(element.lyric) ? element.lyric[0] : element.lyric;
-        const { text, syllabic } = parseLyricElement(lyric);
+    else if (elementType === 'note') {
+      // Check for lyric in the note
+      const lyricItem = elementValue.find((item: any) => item.lyric);
+      if (lyricItem) {
+        const { text, syllabic } = parseLyricElement(lyricItem.lyric);
         parsedElements.push({
           type: 'lyric',
           value: text,
           syllabic: syllabic
         });
       }
-      if (element.rest) {
+
+      // Check for rest
+      const restItem = elementValue.find((item: any) => item.rest);
+      if (restItem) {
         parsedElements.push({
           type: 'rest',
           value: '1'
         });
       }
     }
-    else if (key === 'print' && element['@_new-system'] === 'yes') {
-      parsedElements.push({
-        type: 'newline',
-        value: 'newline'
-      });
-    }
-  };
-  
-  // Iterate through measure properties in order
-  for (const key of elementKeys) {
-    const value = measure[key];
-    
-    if (Array.isArray(value)) {
-      // If it's an array, process each element
-      value.forEach(element => processElement(key, element));
-    } else if (value) {
-      // If it's a single element, process it
-      processElement(key, value);
+    else if (elementType === 'print') {
+      const attrs = element[':@'];
+      if (attrs?.['@_new-system'] === 'yes') {
+        parsedElements.push({
+          type: 'newline',
+          value: 'newline'
+        });
+      }
     }
   }
-  
+
   return parsedElements;
 }
 
@@ -135,11 +155,11 @@ function parseElementsFromAMeasure(measure: any) {
  */
 export default function parseMusicXMLFromMeasures(measures: any[]) {
   let parsedElements: XMLParsedElement[] = [];
-  
+
   for (const measure of measures) {
     parsedElements.push(...parseElementsFromAMeasure(measure));
   }
-  
+
   return parsedElements;
 }
 

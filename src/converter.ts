@@ -31,6 +31,12 @@ function toChordPro(tokens: XMLParsedElement[]): string {
         result += line.trim() + '\n';
         line = '';
       }
+    } else if (token.type === 'rehearsal') {
+      if (line.trim()) {
+        result += line.trim() + '\n';
+        line = '';
+      }
+      result += `{${token.value}}\n`;
     }
 
     i++;

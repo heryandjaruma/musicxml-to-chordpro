@@ -10,83 +10,17 @@ Thomas Obadiah Chisholm,
 William M. Runyan</creator>
     <encoding>
       <software>MuseScore 4.5.2</software>
-      <encoding-date>2025-10-01</encoding-date>
+      <encoding-date>2025-10-12</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
-      <supports element="print" attribute="new-page" type="yes" value="yes"/>
-      <supports element="print" attribute="new-system" type="yes" value="yes"/>
+      <supports element="print" attribute="new-page" type="no"/>
+      <supports element="print" attribute="new-system" type="no"/>
       <supports element="stem" type="yes"/>
       </encoding>
     </identification>
   <defaults>
-    <scaling>
-      <millimeters>6.99912</millimeters>
-      <tenths>40</tenths>
-      </scaling>
-    <page-layout>
-      <page-height>1696.93</page-height>
-      <page-width>1200.48</page-width>
-      <page-margins type="even">
-        <left-margin>85.725</left-margin>
-        <right-margin>85.725</right-margin>
-        <top-margin>85.725</top-margin>
-        <bottom-margin>85.725</bottom-margin>
-        </page-margins>
-      <page-margins type="odd">
-        <left-margin>85.725</left-margin>
-        <right-margin>85.725</right-margin>
-        <top-margin>85.725</top-margin>
-        <bottom-margin>85.725</bottom-margin>
-        </page-margins>
-      </page-layout>
-    <appearance>
-      <line-width type="light barline">1.8</line-width>
-      <line-width type="heavy barline">5.5</line-width>
-      <line-width type="beam">5</line-width>
-      <line-width type="bracket">4.5</line-width>
-      <line-width type="dashes">1</line-width>
-      <line-width type="enclosure">1</line-width>
-      <line-width type="ending">1.1</line-width>
-      <line-width type="extend">1</line-width>
-      <line-width type="leger">1.6</line-width>
-      <line-width type="pedal">1.1</line-width>
-      <line-width type="octave shift">1.1</line-width>
-      <line-width type="slur middle">2.1</line-width>
-      <line-width type="slur tip">0.5</line-width>
-      <line-width type="staff">1.1</line-width>
-      <line-width type="stem">1</line-width>
-      <line-width type="tie middle">2.1</line-width>
-      <line-width type="tie tip">0.5</line-width>
-      <line-width type="tuplet bracket">1</line-width>
-      <line-width type="wedge">1.2</line-width>
-      <note-size type="cue">70</note-size>
-      <note-size type="grace">70</note-size>
-      <note-size type="grace-cue">49</note-size>
-      </appearance>
-    <music-font font-family="Leland"/>
-    <word-font font-family="Edwin" font-size="10"/>
-    <lyric-font font-family="Edwin" font-size="10"/>
+    <concert-score/>
     </defaults>
-  <credit page="1">
-    <credit-type>title</credit-type>
-    <credit-words default-x="600.241173" default-y="1611.208292" justify="center" valign="top" font-size="22">Besar Setia-Mu, Allah Bapaku</credit-words>
-    </credit>
-  <credit page="1">
-    <credit-type>subtitle</credit-type>
-    <credit-words default-x="600.241173" default-y="1554.058251" justify="center" valign="top" font-size="14">BNBK No. 2</credit-words>
-    </credit>
-  <credit page="1">
-    <credit-type>composer</credit-type>
-    <credit-words default-x="1114.75731" default-y="1445.425993" justify="right" valign="bottom">Lee Fishers
-</credit-words>
-    <credit-words>
-</credit-words>
-    <credit-words>Thomas Obadiah Chisholm
-</credit-words>
-    <credit-words>
-</credit-words>
-    <credit-words>William M. Runyan</credit-words>
-    </credit>
   <part-list>
     <score-part id="P1">
       <part-name>Piano</part-name>
@@ -105,16 +39,7 @@ William M. Runyan</creator>
       </score-part>
     </part-list>
   <part id="P1">
-    <measure number="1" width="326.92">
-      <print>
-        <system-layout>
-          <system-margins>
-            <left-margin>50</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <top-system-distance>258.31</top-system-distance>
-          </system-layout>
-        </print>
+    <measure number="1">
       <attributes>
         <divisions>4</divisions>
         <key>
@@ -137,13 +62,13 @@ William M. Runyan</creator>
         </harmony>
       <direction placement="above" system="only-top">
         <direction-type>
-          <words default-x="32.7" default-y="24.91" relative-y="20" font-weight="bold" font-size="12">Moderato</words>
+          <words font-weight="bold" font-size="12">Moderato</words>
           </direction-type>
         <sound tempo="114"/>
         </direction>
       <direction placement="above" system="only-top">
         <direction-type>
-          <metronome parentheses="no" default-x="32.7" default-y="50.02" relative-y="20">
+          <metronome parentheses="no">
             <beat-unit>quarter</beat-unit>
             <per-minute>92</per-minute>
             </metronome>
@@ -152,10 +77,10 @@ William M. Runyan</creator>
         </direction>
       <direction placement="above" system="only-top">
         <direction-type>
-          <rehearsal default-x="-20" default-y="31.57" relative-y="20" font-weight="bold" font-size="14">Verse</rehearsal>
+          <rehearsal font-weight="bold" font-size="14">Verse</rehearsal>
           </direction-type>
         </direction>
-      <note default-x="108.43" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -165,12 +90,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Be</text>
           </lyric>
         </note>
-      <note default-x="180.66" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -180,7 +105,7 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>sar</text>
           </lyric>
@@ -191,7 +116,7 @@ William M. Runyan</creator>
           </root>
         <kind use-symbols="yes">augmented</kind>
         </harmony>
-      <note default-x="252.89" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -201,20 +126,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>se</text>
           </lyric>
         </note>
       </measure>
-    <measure number="2" width="226.25">
+    <measure number="2">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -223,14 +148,14 @@ William M. Runyan</creator>
         <duration>6</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot default-x="30.49" default-y="-35"/>
+        <dot/>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>ti</text>
           </lyric>
         </note>
-      <note default-x="104.06" default-y="-40">
+      <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -239,12 +164,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>eighth</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>a</text>
           </lyric>
         </note>
-      <note default-x="152.22" default-y="-40">
+      <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -253,20 +178,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>Mu</text>
           </lyric>
         </note>
       </measure>
-    <measure number="3" width="230.99">
+    <measure number="3">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -275,12 +200,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Al</text>
           </lyric>
         </note>
-      <note default-x="84.73" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -289,12 +214,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>lah</text>
           </lyric>
         </note>
-      <note default-x="156.96" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -303,34 +228,34 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Ba</text>
           </lyric>
         </note>
       </measure>
-    <measure number="4" width="194.88">
-      <note default-x="12.5" default-y="-30">
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
-          <syllabic>middle</syllabic>
-          <text>pa</text>
-          </lyric>
-        </note>
+    <measure number="4">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="84.73" default-y="-35">
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1">
+          <syllabic>middle</syllabic>
+          <text>pa</text>
+          </lyric>
+        </note>
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -340,29 +265,21 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>half</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>ku</text>
           </lyric>
         </note>
       </measure>
-    <measure number="5" width="336.73">
-      <print new-system="yes">
-        <system-layout>
-          <system-margins>
-            <left-margin>0</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <system-distance>125.31</system-distance>
-          </system-layout>
-        </print>
+    <measure number="5">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="86.31" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -371,12 +288,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Be</text>
           </lyric>
         </note>
-      <note default-x="169.18" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -386,12 +303,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>sar</text>
           </lyric>
         </note>
-      <note default-x="252.06" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -400,13 +317,13 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>dan</text>
           </lyric>
         </note>
       </measure>
-    <measure number="6" width="257.48">
+    <measure number="6">
       <harmony print-frame="no">
         <root>
           <root-step>F</root-step>
@@ -414,7 +331,7 @@ William M. Runyan</creator>
           </root>
         <kind text="m">minor</kind>
         </harmony>
-      <note default-x="12.5" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -422,14 +339,14 @@ William M. Runyan</creator>
         <duration>6</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot default-x="30.49" default-y="-25"/>
+        <dot/>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ber</text>
           </lyric>
         </note>
-      <note default-x="117.56" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -438,12 +355,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>eighth</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>lim</text>
           </lyric>
         </note>
-      <note default-x="172.81" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -453,20 +370,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pah</text>
           </lyric>
         </note>
       </measure>
-    <measure number="7" width="262.93">
+    <measure number="7">
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-40">
+      <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -475,12 +392,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ke</text>
           </lyric>
         </note>
-      <note default-x="95.38" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -490,12 +407,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>pa</text>
           </lyric>
         </note>
-      <note default-x="178.25" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <alter>1</alter>
@@ -506,20 +423,20 @@ William M. Runyan</creator>
         <type>quarter</type>
         <accidental>sharp</accidental>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>da</text>
           </lyric>
         </note>
       </measure>
-    <measure number="8" width="171.89">
+    <measure number="8">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -527,31 +444,23 @@ William M. Runyan</creator>
         <duration>12</duration>
         <voice>1</voice>
         <type>half</type>
-        <dot default-x="30.49" default-y="-25"/>
+        <dot/>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.55" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>ku</text>
           </lyric>
         </note>
       </measure>
-    <measure number="9" width="323.72">
-      <print new-system="yes">
-        <system-layout>
-          <system-margins>
-            <left-margin>0</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <system-distance>125.31</system-distance>
-          </system-layout>
-        </print>
+    <measure number="9">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="86.31" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -560,12 +469,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Ti</text>
           </lyric>
         </note>
-      <note default-x="164.84" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -574,12 +483,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>a</text>
           </lyric>
         </note>
-      <note default-x="243.38" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -589,20 +498,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>da</text>
           </lyric>
         </note>
       </measure>
-    <measure number="10" width="244.76">
+    <measure number="10">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -610,14 +519,14 @@ William M. Runyan</creator>
         <duration>6</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot default-x="30.49" default-y="-5"/>
+        <dot/>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ku</text>
           </lyric>
         </note>
-      <note default-x="112.06" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -627,12 +536,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>rang</text>
           </lyric>
         </note>
-      <note default-x="164.42" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -641,20 +550,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>dan</text>
           </lyric>
         </note>
       </measure>
-    <measure number="11" width="249.91">
+    <measure number="11">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind text="7">dominant</kind>
         </harmony>
-      <note default-x="12.5" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -663,12 +572,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ti</text>
           </lyric>
         </note>
-      <note default-x="91.04" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -677,12 +586,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>dak</text>
           </lyric>
         </note>
-      <note default-x="169.58" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -692,20 +601,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ber</text>
           </lyric>
         </note>
       </measure>
-    <measure number="12" width="210.64">
+    <measure number="12">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -715,12 +624,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>u</text>
           </lyric>
         </note>
-      <note default-x="91.04" default-y="-40">
+      <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -729,29 +638,21 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>half</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-42.36" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>bah</text>
           </lyric>
         </note>
       </measure>
-    <measure number="13" width="336.73">
-      <print new-system="yes">
-        <system-layout>
-          <system-margins>
-            <left-margin>0</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <system-distance>125.31</system-distance>
-          </system-layout>
-        </print>
+    <measure number="13">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="86.31" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -760,12 +661,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Sem</text>
           </lyric>
         </note>
-      <note default-x="169.18" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -775,12 +676,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>pur</text>
           </lyric>
         </note>
-      <note default-x="252.06" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -789,20 +690,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>na</text>
           </lyric>
         </note>
       </measure>
-    <measure number="14" width="257.48">
+    <measure number="14">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -810,14 +711,14 @@ William M. Runyan</creator>
         <duration>6</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot default-x="30.49" default-y="-5"/>
+        <dot/>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>dan</text>
           </lyric>
         </note>
-      <note default-x="117.56" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -826,7 +727,7 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>eighth</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>te</text>
           </lyric>
@@ -837,7 +738,7 @@ William M. Runyan</creator>
           </root>
         <kind text="m">minor</kind>
         </harmony>
-      <note default-x="172.81" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -846,20 +747,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>tap</text>
           </lyric>
         </note>
       </measure>
-    <measure number="15" width="262.93">
+    <measure number="15">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -869,12 +770,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>se</text>
           </lyric>
         </note>
-      <note default-x="95.38" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -884,12 +785,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>la</text>
           </lyric>
         </note>
-      <note default-x="178.25" default-y="-40">
+      <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -898,20 +799,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>ma</text>
           </lyric>
         </note>
       </measure>
-    <measure number="16" width="171.89">
+    <measure number="16">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-45">
+      <note>
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -919,24 +820,16 @@ William M. Runyan</creator>
         <duration>12</duration>
         <voice>1</voice>
         <type>half</type>
-        <dot default-x="30.49" default-y="-45"/>
+        <dot/>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-40.1" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>nya</text>
           </lyric>
         </note>
       </measure>
-    <measure number="17" width="320.77">
-      <print new-system="yes">
-        <system-layout>
-          <system-margins>
-            <left-margin>0</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <system-distance>125.31</system-distance>
-          </system-layout>
-        </print>
+    <measure number="17">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
@@ -945,10 +838,10 @@ William M. Runyan</creator>
         </harmony>
       <direction placement="above" system="only-top">
         <direction-type>
-          <rehearsal default-x="-25" default-y="31.85" relative-y="20" font-weight="bold" font-size="14">Chorus</rehearsal>
+          <rehearsal font-weight="bold" font-size="14">Chorus</rehearsal>
           </direction-type>
         </direction>
-      <note default-x="86.31" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -957,12 +850,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Be</text>
           </lyric>
         </note>
-      <note default-x="163.86" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -971,12 +864,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>sar</text>
           </lyric>
         </note>
-      <note default-x="241.42" default-y="-40">
+      <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -985,20 +878,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>se</text>
           </lyric>
         </note>
       </measure>
-    <measure number="18" width="230.65">
+    <measure number="18">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -1006,15 +899,15 @@ William M. Runyan</creator>
         <duration>3</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <dot default-x="30.49" default-y="-25"/>
+        <dot/>
         <stem>up</stem>
         <beam number="1">begin</beam>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>ti</text>
           </lyric>
         </note>
-      <note default-x="78.04" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1026,7 +919,7 @@ William M. Runyan</creator>
         <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>a</text>
           </lyric>
@@ -1038,7 +931,7 @@ William M. Runyan</creator>
         <kind>major</kind>
         <offset>4</offset>
         </harmony>
-      <note default-x="112.51" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1048,20 +941,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>half</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>Mu</text>
           </lyric>
         </note>
       </measure>
-    <measure number="19" width="246.97">
+    <measure number="19">
       <harmony print-frame="no">
         <root>
           <root-step>B</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1070,12 +963,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>be</text>
           </lyric>
         </note>
-      <note default-x="90.06" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1084,12 +977,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>sar</text>
           </lyric>
         </note>
-      <note default-x="167.61" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1099,20 +992,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>se</text>
           </lyric>
         </note>
       </measure>
-    <measure number="20" width="230.65">
+    <measure number="20">
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
           </root>
         <kind text="m">minor</kind>
         </harmony>
-      <note default-x="12.5" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1120,15 +1013,15 @@ William M. Runyan</creator>
         <duration>3</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <dot default-x="30.49" default-y="-25"/>
+        <dot/>
         <stem>up</stem>
         <beam number="1">begin</beam>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>ti</text>
           </lyric>
         </note>
-      <note default-x="78.04" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -1139,12 +1032,12 @@ William M. Runyan</creator>
         <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>a</text>
           </lyric>
         </note>
-      <note default-x="112.51" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -1153,29 +1046,21 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>half</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>Mu</text>
           </lyric>
         </note>
       </measure>
-    <measure number="21" width="335.24">
-      <print new-system="yes">
-        <system-layout>
-          <system-margins>
-            <left-margin>0</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <system-distance>125.31</system-distance>
-          </system-layout>
-        </print>
+    <measure number="21">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="86.31" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1184,12 +1069,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Ti</text>
           </lyric>
         </note>
-      <note default-x="168.68" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1198,12 +1083,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>ap</text>
           </lyric>
         </note>
-      <note default-x="251.06" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1213,20 +1098,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>pa</text>
           </lyric>
         </note>
       </measure>
-    <measure number="22" width="261.43">
+    <measure number="22">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1235,12 +1120,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gi</text>
           </lyric>
         </note>
-      <note default-x="94.88" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1249,12 +1134,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>nam</text>
           </lyric>
         </note>
-      <note default-x="177.25" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1263,20 +1148,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pak</text>
           </lyric>
         </note>
       </measure>
-    <measure number="23" width="261.43">
+    <measure number="23">
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1286,12 +1171,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>rah</text>
           </lyric>
         </note>
-      <note default-x="94.88" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1300,12 +1185,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>mat</text>
           </lyric>
         </note>
-      <note default-x="177.25" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1314,20 +1199,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ba</text>
           </lyric>
         </note>
       </measure>
-    <measure number="24" width="170.94">
+    <measure number="24">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1335,31 +1220,23 @@ William M. Runyan</creator>
         <duration>12</duration>
         <voice>1</voice>
         <type>half</type>
-        <dot default-x="30.49" default-y="-25"/>
+        <dot/>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>ru</text>
           </lyric>
         </note>
       </measure>
-    <measure number="25" width="323.72">
-      <print new-system="yes">
-        <system-layout>
-          <system-margins>
-            <left-margin>0</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <system-distance>125.31</system-distance>
-          </system-layout>
-        </print>
+    <measure number="25">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind text="7">dominant</kind>
         </harmony>
-      <note default-x="86.31" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1368,12 +1245,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="4.6" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>'Kau</text>
           </lyric>
         </note>
-      <note default-x="164.84" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1382,12 +1259,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>t'lah</text>
           </lyric>
         </note>
-      <note default-x="243.38" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1397,20 +1274,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>se</text>
           </lyric>
         </note>
       </measure>
-    <measure number="26" width="244.76">
+    <measure number="26">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1418,14 +1295,14 @@ William M. Runyan</creator>
         <duration>6</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot default-x="30.49" default-y="-5"/>
+        <dot/>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>dia</text>
           </lyric>
         </note>
-      <note default-x="112.06" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1435,12 +1312,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>eighth</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>kan</text>
           </lyric>
         </note>
-      <note default-x="164.42" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1449,20 +1326,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>s'ga</text>
           </lyric>
         </note>
       </measure>
-    <measure number="27" width="249.91">
+    <measure number="27">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind text="m">minor</kind>
         </harmony>
-      <note default-x="12.5" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1471,12 +1348,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>la</text>
           </lyric>
         </note>
-      <note default-x="91.04" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -1485,7 +1362,7 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>yang</text>
           </lyric>
@@ -1496,7 +1373,7 @@ William M. Runyan</creator>
           </root>
         <kind text="7">dominant</kind>
         </harmony>
-      <note default-x="169.58" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1506,20 +1383,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ku</text>
           </lyric>
         </note>
       </measure>
-    <measure number="28" width="210.64">
+    <measure number="28">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1529,12 +1406,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>per</text>
           </lyric>
         </note>
-      <note default-x="91.04" default-y="-40">
+      <note>
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -1543,29 +1420,21 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>half</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-44.86" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>lu</text>
           </lyric>
         </note>
       </measure>
-    <measure number="29" width="334.19">
-      <print new-system="yes">
-        <system-layout>
-          <system-margins>
-            <left-margin>0</left-margin>
-            <right-margin>0</right-margin>
-            </system-margins>
-          <system-distance>125.31</system-distance>
-          </system-layout>
-        </print>
+    <measure number="29">
+      <print new-system="yes"/>
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="86.31" default-y="-20">
+      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1574,12 +1443,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Be</text>
           </lyric>
         </note>
-      <note default-x="168.33" default-y="-15">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1589,12 +1458,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>sar</text>
           </lyric>
         </note>
-      <note default-x="250.36" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1603,20 +1472,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>se</text>
           </lyric>
         </note>
       </measure>
-    <measure number="30" width="254.99">
+    <measure number="30">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-10">
+      <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1624,14 +1493,14 @@ William M. Runyan</creator>
         <duration>6</duration>
         <voice>1</voice>
         <type>quarter</type>
-        <dot default-x="30.49" default-y="-5"/>
+        <dot/>
         <stem>down</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>ti</text>
           </lyric>
         </note>
-      <note default-x="116.48" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1640,7 +1509,7 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>eighth</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>a</text>
           </lyric>
@@ -1651,7 +1520,7 @@ William M. Runyan</creator>
           </root>
         <kind text="m">minor</kind>
         </harmony>
-      <note default-x="171.17" default-y="-25">
+      <note>
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1661,22 +1530,22 @@ William M. Runyan</creator>
         <type>quarter</type>
         <stem>up</stem>
         <notations>
-          <fermata type="upright" default-y="6.5" relative-y="5"/>
+          <fermata type="upright"/>
           </notations>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>Mu</text>
           </lyric>
         </note>
       </measure>
-    <measure number="31" width="260.38">
+    <measure number="31">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-35">
+      <note>
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1686,12 +1555,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>ke</text>
           </lyric>
         </note>
-      <note default-x="94.53" default-y="-30">
+      <note>
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -1700,12 +1569,12 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>pa</text>
           </lyric>
         </note>
-      <note default-x="176.55" default-y="-50">
+      <note>
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1715,20 +1584,20 @@ William M. Runyan</creator>
         <voice>1</voice>
         <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>middle</syllabic>
           <text>da</text>
           </lyric>
         </note>
       </measure>
-    <measure number="32" width="179.47">
+    <measure number="32">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
           </root>
         <kind>major</kind>
         </harmony>
-      <note default-x="12.5" default-y="-45">
+      <note>
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -1736,9 +1605,9 @@ William M. Runyan</creator>
         <duration>12</duration>
         <voice>1</voice>
         <type>half</type>
-        <dot default-x="30.49" default-y="-45"/>
+        <dot/>
         <stem>up</stem>
-        <lyric number="1" default-x="6.5" default-y="-50.26" relative-y="-30">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>ku</text>
           </lyric>

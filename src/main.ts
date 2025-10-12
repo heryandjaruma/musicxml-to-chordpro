@@ -7,10 +7,10 @@ const xml = await fetch('/nyanyian_2.musicxml')
 const xmlData = await xml.text()
 
 const measures = await getMeasures(xmlData)
-console.log(measures)
+// console.log(measures)
 
 const parsedElements = parseMusicXMLFromMeasures(measures)
-console.log(parsedElements)
+// console.log(parsedElements)
 
 const chordPro = toChordPro(parsedElements)
 

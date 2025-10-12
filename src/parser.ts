@@ -143,6 +143,22 @@ function parseElementsFromAMeasure(measure: any[]) {
         });
       }
     }
+    else if (elementType === 'direction') {
+      // add parsing rehearsal text
+      const targetValue = element['direction']?.[0]?.['direction-type']?.[0]?.['rehearsal']?.[0]?.['#text'];
+      // if (targetValue && targetValue.toLowerCase() === 'verse') {
+      //   parsedElements.push({
+      //     type: 'rehearsal',
+      //     value: 'verse'
+      //   });
+      // } 
+      if (targetValue && targetValue.toLowerCase() === 'chorus') {
+        parsedElements.push({
+          type: 'rehearsal',
+          value: 'chorus'
+        });
+      }
+    }
   }
 
   return parsedElements;

@@ -8,3 +8,15 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+em.comment {
+  display: block;
+  margin-top: 1em;
+  font-style: italic;
+  color: #666;
+}
+
+em.comment:has-text("chorus") {
+  font-weight: bold;
+  margin-top: 1.5em;
+}

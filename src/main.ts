@@ -3,7 +3,7 @@ import { toChordPro } from './converter.ts';
 import parseMusicXMLFromMeasures, { getMeasures } from './parser.ts';
 import { parseChordPro } from './renderer.ts';
 
-const xml = await fetch('/nyanyian_2.musicxml')
+const xml = await fetch('/nyanyian_4.musicxml')
 const xmlData = await xml.text()
 
 const measures = await getMeasures(xmlData)

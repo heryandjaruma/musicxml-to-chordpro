@@ -8,7 +8,7 @@
     <creator type="composer">J. L. de Fretes</creator>
     <encoding>
       <software>MuseScore 4.5.2</software>
-      <encoding-date>2025-10-11</encoding-date>
+      <encoding-date>2025-10-12</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
       <supports element="print" attribute="new-page" type="no"/>
@@ -302,16 +302,9 @@
     <measure number="6">
       <harmony print-frame="no">
         <root>
-          <root-step>C</root-step>
+          <root-step>F</root-step>
           </root>
         <kind>major</kind>
-        </harmony>
-      <harmony print-frame="no">
-        <root>
-          <root-step>B</root-step>
-          </root>
-        <kind>major</kind>
-        <offset>4</offset>
         </harmony>
       <note>
         <pitch>
@@ -333,8 +326,7 @@
         </note>
       <harmony print-frame="no">
         <root>
-          <root-step>B</root-step>
-          <root-alter>-1</root-alter>
+          <root-step>C</root-step>
           </root>
         <kind>major</kind>
         </harmony>
@@ -358,12 +350,6 @@
       </measure>
     <measure number="7">
       <print new-system="yes"/>
-      <harmony print-frame="no">
-        <root>
-          <root-step>C</root-step>
-          </root>
-        <kind>major</kind>
-        </harmony>
       <note>
         <pitch>
           <step>A</step>
@@ -1139,21 +1125,29 @@
           <step>F</step>
           <octave>4</octave>
           </pitch>
-        <duration>8</duration>
+        <duration>4</duration>
+        <tie type="start"/>
         <voice>1</voice>
-        <type>half</type>
+        <type>quarter</type>
         <stem>up</stem>
-        <lyric number="1">
-          <syllabic>begin</syllabic>
-          <text>ku</text>
-          </lyric>
+        <notations>
+          <tied type="start"/>
+          </notations>
         </note>
-      <harmony print-frame="no">
-        <root>
-          <root-step>C</root-step>
-          </root>
-        <kind>major</kind>
-        </harmony>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop"/>
+          </notations>
+        </note>
       <note>
         <pitch>
           <step>G</step>

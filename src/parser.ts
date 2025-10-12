@@ -152,11 +152,14 @@ function parseElementsFromAMeasure(measure: any[]) {
       //     value: 'verse'
       //   });
       // } 
+
+      // push into parsedElements into the second last
+
       if (targetValue && targetValue.toLowerCase() === 'chorus') {
-        parsedElements.push({
+        parsedElements.splice(-2, 0, {
           type: 'rehearsal',
-          value: 'chorus'
-        });
+          value: 'comment: chorus'
+        })
       }
     }
   }

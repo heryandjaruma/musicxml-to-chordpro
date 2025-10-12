@@ -123,6 +123,18 @@ function parseChordPro(template: string, transpose: number | false = false): str
 					case "comment":
 					case "c":
 						wrap = "em";
+						let displayText = text;
+
+						if (text.toLowerCase() === 'chorus') {
+							buffer.push('<br/>');
+							displayText = '[Koor]';
+						} else if (text.toLowerCase().includes('chorus')) {
+							buffer.push('<br/>');
+							displayText = '[' + text.toUpperCase() + ']';
+						}
+
+						buffer.push('<' + wrap + ' class="' + command + '">' + displayText + '</' + wrap + '>');
+						wrap = "";
 						break;
 				}
 
